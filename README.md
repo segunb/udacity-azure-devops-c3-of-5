@@ -62,7 +62,7 @@ git clone git@github.com:segunb/udacity-azure-devops-c3-of-5.git
 cd udacity-azure-devops-c3-of-5
 ```
 
-Project cloned into Azure Cloud Shell: See screenshot uploaded with submission
+Project cloned into Azure Cloud Shell: see https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ### 2. Set up the environment and run the checks
 
@@ -81,15 +81,15 @@ Then install, lint and test in one go:
 make all
 ```
 
-Passing make all: See screenshot uploaded with submission
+Passing make all: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 Output of a test run:
 
-Output of a test run: See screenshot uploaded with submission
+Output of a test run: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 The same steps run automatically in GitHub Actions on every push to `main`. The results are under the **Actions** tab of the GitHub repo.
 
-Passing GitHub Actions build: See screenshot uploaded with submission
+Passing GitHub Actions build: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ### 3. Run the app locally (optional)
 
@@ -129,7 +129,7 @@ This runs `az webapp up`, which creates the App Service plan and web app if they
 
 The app name must be globally unique, so pass your own if `flask-sklearn-c3` is taken. The app is served at `https://<app-name>.azurewebsites.net`, for example https://flask-sklearn-c3.azurewebsites.net.
 
-Project running on Azure App Service: See screenshot uploaded with submission
+Project running on Azure App Service: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ### 5. Make a prediction against the deployed app
 
@@ -146,7 +146,7 @@ Port: 443
 {"prediction":[2.431574790057212]}
 ```
 
-Successful prediction from the deployed app: See screenshot uploaded with submission
+Successful prediction from the deployed app: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ### 6. Set up continuous delivery with Azure Pipelines
 
@@ -164,7 +164,7 @@ The pipeline uses a Microsoft-hosted `ubuntu-latest` agent. If your organisation
 az webapp log tail --name flask-sklearn-c3 --resource-group Azuredevops
 ```
 
-Streamed log output from the deployed app: See screenshot uploaded with submission
+Streamed log output from the deployed app: https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ### Clean up
 
@@ -183,3 +183,7 @@ az webapp delete --name flask-sklearn-c3 --resource-group Azuredevops
 * **Use a production server configuration.** Turn off Flask debug mode and set an explicit gunicorn start-up command.
 * **Add a staging slot.** Deploy to a staging slot first and swap into production after a smoke test.
 * **Load test the app.** Add a Locust test to measure how the `/predict` route behaves under load.
+
+## Demo
+
+See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
