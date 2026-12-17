@@ -16,7 +16,7 @@ Every change goes through two automated steps:
 ## Project Plan
 
 * Trello board: https://trello.com/b/0j7XOlCd/udacity-azure-devops
-* Project plan spreadsheet: See submitted uploads for included XLS file
+* Project plan spreadsheet: See https://drive.google.com/drive/folders/1BQR5lir7p0ESYIJTXtYctDBueeiaN0fs?usp=drive_link
 
 ## Instructions
 
